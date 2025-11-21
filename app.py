@@ -9,7 +9,7 @@ hours = float(hours)
 weekly_hours = hours*7
 
 #Display the Result Clearly
-print(f"You are on track to study {weekly_hours} hours this week.")
+print(f"You are on track to sleep {weekly_hours} hours this week.")
 
 #Add Simple Error Handling
 try:
